@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+langchain-classic
+langchain-community
+langgraph
+streamlit
+python-dotenv
+PyPDF2
+faiss-cpu
+requests
+langgraph-checkpoint-sqlite
+ddgs
